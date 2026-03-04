@@ -1,11 +1,10 @@
 {
-  "name": "@windsornguyen/brave-search-mcp",
+  "name": "@iflow-mcp/dedalus-labs-brave-search-mcp",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for web and local search using the Brave Search API",
-  "private": false,
   "type": "module",
   "bin": {
-    "brave-search-mcp": "./dist/index.js"
+    "iflow-mcp_dedalus-labs-brave-search-mcp": "./dist/index.js"
   },
   "files": [
     "dist"
